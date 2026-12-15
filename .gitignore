@@ -1,0 +1,17 @@
+# Python bytecode (Unreal creates these when it runs the plugin)
+__pycache__/
+*.py[cod]
+ 
+# Unreal build output (only appears if you ever add C++ code)
+Binaries/
+Intermediate/
+ 
+# Release zips: attach these to GitHub Releases instead of committing them
+*.zip
+ 
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
