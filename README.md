@@ -18,8 +18,8 @@ If you'd like to watch a video tutorial, [I made one of those here](https://yout
 
 - Package this on itch.io.
 - Post to Fab.
-- Notify any channels that might contain people that would find some value in this little doo-dad.
-- Allow the import of a MIDI track (a single-track MIDI file.) This can be used to synchronize things outside of the scope of just the beats/tempo constraint. For example, if you want to have an animation play during a specific region of your sequence, you would have a MIDI note that starts where you want the animation to kick off and lasts as long as you want the animation to play. These "MIDI note markers" would be placed in a different color so you can spot them among the other markers. There should be an option to generate MIDI markers only, beat markers only, or both at the same time.
+- ~~Notify any channels that might contain people that would find some value in this little doo-dad.~~
+- ~~Allow the import of a MIDI track (a single-track MIDI file.) This can be used to synchronize things outside of the scope of just the beats/tempo constraint. For example, if you want to have an animation play during a specific region of your sequence, you would have a MIDI note that starts where you want the animation to kick off and lasts as long as you want the animation to play. These "MIDI note markers" would be placed in a different color so you can spot them among the other markers. There should be an option to generate MIDI markers only, beat markers only, or both at the same time.~~ **This (and associated documentation) should be committed/pushed to the repo shortly as the feature is under active development.**
 
 ## Requirements
 
