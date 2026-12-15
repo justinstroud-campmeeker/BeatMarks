@@ -64,6 +64,10 @@ Marks you added while the beats were showing are kept too.
 
 Your saved marks are stored inside the Level Sequence asset, so **save the sequence** after placing beats.
 
+## MIDI File Import
+
+Documentation is underway
+
 ## Notes
 
 - Beat marks are identified by `[BeatMarks]` in their comment. Editing that comment makes the mark one of
