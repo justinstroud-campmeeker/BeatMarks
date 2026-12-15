@@ -5,6 +5,8 @@
 Put a Sequencer mark on every beat of your music. Animate to the beat, line up cuts and time
 choreography without counting frames.
 
+If you'd like to watch a video tutorial, [I made one of those here](https://youtu.be/vumttzV5WwE).
+
 - Enter a BPM and get a mark on every beat to the end of the playback range.
 - Marks are labeled by bar and beat (`1.2`, `1.3` ... `2.1`). The first beat is red and the first beat of each bar is orange.
 - Your own marks are saved first, and **Restore Marks** puts them back exactly as they were.
